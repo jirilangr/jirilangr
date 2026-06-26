@@ -16,4 +16,4 @@ I help knowledge-work organizations turn AI hype into governed systems that ship
 
 ---
 
-🌐 [jirilangr.cz](https://jirilangr.cz) · 💼 [LinkedIn](https://linkedin.com/in/jirilangr)
+🌐 [jirilangr.cz](https://jirilangr.cz) · 🧠 [Second brain](https://brain.jirilangr.cz/en) · 💼 [LinkedIn](https://linkedin.com/in/jirilangr)
